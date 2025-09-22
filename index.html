@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Cartas</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <section id="participanteForm">
+        <h3>Datos del participante</h3>
+        <input type="text" id="participanteForm_inNombre" placeholder="Nombre del participante"></input>
+        <input type="text" id="participanteForm_inCarta1" placeholder="Carta 1"></input>
+        <input type="text" id="participanteForm_inCarta2" placeholder="Carta 2"></input>
+        <input type="text" id="participanteForm_inCarta3" placeholder="Carta 3"></input>
+        <button id="participanteForm_btProcesar">Procesar</button>
+    </section>
+    <section id="mainForm">
+        <h3>Info del Juego</h3>
+        <div id="mainForm_salida"></div>
+    </section>
+    <script type="module">
+        import Cl_principal from "./dist/principal.js";
+        new Cl_principal()
+    </script>
+</body>
+</html>
